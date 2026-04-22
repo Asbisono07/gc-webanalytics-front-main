@@ -1,0 +1,25 @@
+{
+  "name": "gc-webanalytics-front",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itglobalcigars/gc-webanalytics-front.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/itglobalcigars/gc-webanalytics-front/issues"
+  },
+  "homepage": "https://github.com/itglobalcigars/gc-webanalytics-front#readme",
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.0.6",
+    "vite": "^8.0.9"
+  }
+}
