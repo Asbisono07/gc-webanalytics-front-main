@@ -212,38 +212,22 @@
                {{ fila.Personal }} Pers.
 </div>
               </td>
-              <td class="border border-gray-400 p-3 text-left leading-tight bg-white">
-             <div class="space-y-1">
-  <div class="flex items-center gap-2">
-   <!-- Línea del lote -->
-<div class="text-[11px]">{{ fila.Lote }}</div>
-
-
-<!-- Línea de capa y variedad -->
-<div class="flex items-center gap-2">
-  <div class="text-[11px]">{{ fila.capa }}</div>
-  
-</div>
-    <a
-      href="#"
-      @click.stop.prevent="verCertificado(fila)"
-      class="text-blue-600 hover:text-blue-800 underline text-xs"
-    >
-      Certificado
-    </a>
+<td class="border border-gray-400 p-3 text-left leading-tight bg-white">
+  <div class="space-y-1">
+    <div class="flex items-center gap-2">
+      <div class="text-[11px]">{{ fila.Lote }}</div>
+      <button
+        @click.stop="verCertificado(fila)"
+        class="text-blue-600 hover:text-blue-800 underline text-xs font-normal"
+      >Certificado</button>
+    </div>
+    <div class="text-[11px]">{{ fila.identificador }}</div>
+    <div class="flex items-center gap-2">
+      <div class="text-[11px]">{{ fila.capa }}</div>
+      <div class="text-[10px] text-gray-500 uppercase font-black italic">{{ fila.Variedad }}</div>
+    </div>
   </div>
-
-<!-- Línea del identificador (ya correcto) -->
-<div class="text-[11px]">{{ fila.identificador }}</div>
-<div class="text-[10px] text-gray-500 uppercase font-black italic">
-    {{ fila.Variedad }}
-  </div>
-<div class="flex items-center gap-2">
-  <div class="text-[11px]">{{ fila.capa }}</div>
-  
- </div>
-</div>
-              </td>
+</td>
               <td class="border border-gray-400 p-2 text-right font-bold text-base bg-gray-50">{{ Number(fila.capalbs || 0).toFixed(1) }}</td>
               <td class="border border-gray-400 p-2 text-right font-bold text-base bg-gray-50">{{ Number(fila.corteslbs || 0).toFixed(1) }}</td>
               <td class="border border-gray-400 p-2 text-right font-bold text-base bg-gray-50">{{ Number(fila.picaduralbs || 0).toFixed(1) }}</td>
